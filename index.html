@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ámbito Distribución | Materiales para catering profesional</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ámbito Distribución: proveedor especializado en materiales para empresas de catering y restauración colectiva a gran escala." />
+  <style>
+    :root {
+      --bg: #f5f6fa;
+      --bg-alt: #ffffff;
+      --primary: #004c7d;
+      --primary-soft: #e0edf7;
+      --accent: #00a0df;
+      --text: #1f2933;
+      --muted: #6b7b8c;
+      --radius: 1rem;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* HEADER / NAV */
+
+    .site-header {
+      background: radial-gradient(circle at top left, #00a0df 0, #004c7d 45%, #020617 100%);
+      color: #fff;
+      padding-bottom: 3rem;
+    }
+
+    .topbar {
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(15,23,42,0.9), rgba(15,23,42,0.7));
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 0.9rem;
+      background: linear-gradient(135deg, #00a0df, #7dd3fc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.5);
+    }
+
+    .brand span {
+      font-size: 1rem;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 500;
+      opacity: 0.8;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      opacity: 0.85;
+      position: relative;
+      padding-bottom: 0.15rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: #7dd3fc;
+      transition: width 0.2s;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      white-space: nowrap;
+    }
+
+    .nav-cta span {
+      font-size: 1.1rem;
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      background: rgba(15,23,42,0.8);
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.35);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 4vw, 3rem);
+      margin: 0 0 0.75rem;
+      letter-spacing: 0.01em;
+    }
+
+    .hero h1 span {
+      color: #7dd3fc;
+    }
+
+    .hero-sub {
+      max-width: 32rem;
+      font-size: 0.98rem;
+      opacity: 0.92;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 1.75rem;
+      align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      border-radius: 999px;
+      padding: 0.85rem 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #7dd3fc, #0ea5e9);
+      color: #0f172a;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.45);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #e5e7eb;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      opacity: 0.85;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+      max-width: 22rem;
+      font-size: 0.8rem;
+    }
+
+    .metric {
+      background: rgba(15,23,42,0.45);
+      border-radius: 0.9rem;
+      padding: 0.8rem 1rem;
+      border: 1px solid rgba(148,163,184,0.4);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.1rem;
+    }
+
+    .hero-panel {
+      background: rgba(15,23,42,0.8);
+      border-radius: 1.6rem;
+      padding: 1.6rem 1.5rem;
+      box-shadow: 0 24px 70px rgba(15,23,42,0.85);
+      border: 1px solid rgba(148,163,184,0.4);
+    }
+
+    .hero-panel h2 {
+      font-size: 1rem;
+      margin: 0 0 0.4rem;
+    }
+
+    .hero-panel p {
+      margin: 0 0 1.3rem;
+      font-size: 0.86rem;
+      color: #e5e7eb;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.6);
+      color: #cbd5f5;
+      background: rgba(15,23,42,0.8);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 0.9rem;
+    }
+
+    .hero-block {
+      background: radial-gradient(circle at top, #0ea5e9, #0f172a);
+      border-radius: 1.1rem;
+      padding: 1rem;
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 130px;
+    }
+
+    .hero-block h3 {
+      margin: 0 0 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-block small {
+      opacity: 0.85;
+      font-size: 0.75rem;
+    }
+
+    .hero-mini {
+      background: radial-gradient(circle at top, #22c55e, #064e3b);
+      border-radius: 1.1rem;
+      padding: 0.9rem;
+      font-size: 0.78rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 130px;
+    }
+
+    /* SECTIONS */
+
+    main {
+      background: linear-gradient(to bottom, var(--bg), #e5edf5);
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    section:nth-of-type(even) {
+      background: var(--bg-alt);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 2.2rem;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header h2 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.6rem, 2.3vw, 2rem);
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* GRID BASICS */
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+      font-size: 0.92rem;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.4rem;
+      font-size: 1.02rem;
+    }
+
+    .card p {
+      margin: 0.2rem 0 0.6rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      margin-bottom: 0.7rem;
+    }
+
+    .pill span {
+      font-size: 0.9rem;
+    }
+
+    ul.clean {
+      list-style: none;
+      padding-left: 0;
+      margin: 0.3rem 0 0;
+      font-size: 0.9rem;
+    }
+
+    ul.clean li {
+      padding-left: 1.1rem;
+      position: relative;
+      margin-bottom: 0.2rem;
+      color: var(--muted);
+    }
+
+    ul.clean li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* TIMELINE */
+
+    .timeline {
+      position: relative;
+      margin-top: 1.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0.4rem;
+      width: 3px;
+      height: 100%;
+      background: #cbd5e1;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.8rem;
+      padding-left: 1.8rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -0.12rem;
+      top: 0.3rem;
+      width: 0.95rem;
+      height: 0.95rem;
+      border-radius: 999px;
+      border: 3px solid var(--accent);
+      background: #fff;
+    }
+
+    .timeline-year {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 0.1rem;
+    }
+
+    .timeline-item h3 {
+      margin: 0 0 0.2rem;
+      font-size: 1rem;
+    }
+
+    .timeline-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* HOW WE WORK STEPS */
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .step {
+      background: #fff;
+      border-radius: 0.9rem;
+      padding: 1.1rem;
+      box-shadow: 0 12px 32px rgba(15,23,42,0.08);
+      position: relative;
+    }
+
+    .step-number {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .step h3 {
+      margin: 0 0 0.2rem;
+      font-size: 0.95rem;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* BLOG */
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.4rem;
+      font-size: 0.86rem;
+    }
+
+    .blog-card {
+      background: #fff;
+      border-radius: 0.9rem;
+      padding: 1.1rem 1.2rem;
+      box-shadow: 0 12px 32px rgba(15,23,42,0.08);
+    }
+
+    .blog-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .blog-card h3 {
+      margin: 0 0 0.3rem;
+      font-size: 0.98rem;
+    }
+
+    .blog-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* CONTACT */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.9fr);
+      gap: 1.75rem;
+      align-items: flex-start;
+    }
+
+    form {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.7rem 1.6rem;
+      box-shadow: var(--shadow-soft);
+      font-size: 0.9rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-bottom: 0.15rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border-radius: 0.6rem;
+      border: 1px solid #cbd5e1;
+      padding: 0.55rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      resize: vertical;
+    }
+
+    textarea {
+      min-height: 90px;
+    }
+
+    .contact-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .contact-meta strong {
+      color: var(--text);
+    }
+
+    .contact-box {
+      background: var(--primary);
+      color: #e5e7eb;
+      border-radius: 1.2rem;
+      padding: 1.6rem 1.5rem;
+      box-shadow: var(--shadow-soft);
+      font-size: 0.9rem;
+    }
+
+    .contact-box h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1rem;
+    }
+
+    .contact-box p {
+      margin: 0 0 0.8rem;
+      color: #e5e7eb;
+    }
+
+    .contact-box ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+      font-size: 0.88rem;
+    }
+
+    .contact-box li {
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-box a {
+      color: #e0f2fe;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #020617;
+      color: #9ca3af;
+      font-size: 0.8rem;
+      padding: 1.8rem 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .footer-inner a {
+      color: #e5e7eb;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-panel {
+        margin-top: 1rem;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .topbar-inner {
+        padding-inline: 1rem;
+      }
+      nav {
+        position: fixed;
+        inset: 56px 0 auto 0;
+        background: rgba(15,23,42,0.98);
+        padding: 0.9rem 1.3rem 1.1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        transform: translateY(-120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: all 0.18s ease-out;
+      }
+      nav.open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-cta {
+        margin-top: 0.6rem;
+      }
+      .nav-toggle {
+        display: inline-flex;
+      }
+      .hero {
+        padding-top: 3.2rem;
+      }
+      .grid-3,
+      .blog-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .steps {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      section {
+        padding: 3rem 0;
+      }
+      .timeline {
+        padding-left: 1rem;
+      }
+      .timeline::before {
+        left: 0.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="inicio">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <a href="#inicio" class="brand">
+          <div class="brand-mark">
+            AD
+          </div>
+          <div>
+            <span>Ámbito Distribución</span>
+            <small>Materiales para catering profesional</small>
+          </div>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menú" id="navToggle">☰</button>
+        <nav id="mainNav">
+          <ul class="nav-links">
+            <li><a href="#soluciones">Soluciones</a></li>
+            <li><a href="#sectores">Sectores</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#quienes-somos">Quiénes somos</a></li>
+            <li><a href="#calidad">Calidad y sostenibilidad</a></li>
+            <li><a href="#blog">Recursos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+          <a href="#contacto" class="nav-cta">Hablemos <span>→</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Especialistas en restauración colectiva y catering
+          </div>
+          <h1>
+            Materiales para servir miles de comidas al día, <span>sin parar tu operación</span>.
+          </h1>
+          <p class="hero-sub">
+            En Ámbito Distribución abastecemos a empresas de catering y restauración colectiva con los materiales profesionales
+            que necesitan para producir y servir con seguridad, eficiencia y control de costes.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contacto" class="btn-primary">
+              Cuéntanos tu operación
+              <span>→</span>
+            </a>
+            <a href="#soluciones" class="btn-secondary">
+              Ver soluciones para catering
+            </a>
+          </div>
+          <p class="hero-note">
+            Ideal para cocinas centrales, colectividades, restauración organizada y grandes volúmenes de servicio.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>Enfoque B2B</strong>
+              Operadores de catering, colectividades y restauración organizada.
+            </div>
+            <div class="metric">
+              <strong>Visión a largo plazo</strong>
+              Relaciones basadas en planificación, datos y confianza.
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <h2>Un partner para tu cocina central</h2>
+          <p>
+            Pasamos de “pedidos urgentes” a un plan de suministro estable: materiales siempre disponibles sin
+            llenar tu almacén de producto inmovilizado.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Envases y embalajes</span>
+            <span class="tag">Menaje y consumibles</span>
+            <span class="tag">Higiene y protección</span>
+          </div>
+          <div class="hero-grid">
+            <div class="hero-block">
+              <div>
+                <h3>Cocinas que nunca se paran</h3>
+                <p>Entregas programadas y reposiciones rápidas según tu calendario de producción.</p>
+              </div>
+              <small>Diseñamos el plan junto a tus equipos de operaciones y compras.</small>
+            </div>
+            <div class="hero-mini">
+              <div>
+                <p><strong>Optimiza consumos y costes</strong></p>
+                <p>Revisamos referencias, simplificamos catálogo y buscamos alternativas más eficientes.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- SOLUCIONES -->
+    <section id="soluciones">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Soluciones para catering profesional</div>
+          <h2>Abastecimiento integral de materiales para tu operación</h2>
+          <p>
+            No vendemos cajas sueltas: diseñamos soluciones de suministro que encajan con tu modelo de cocina,
+            volúmenes de producción y exigencias de servicio.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="pill"><span>●</span> Abastecimiento integral</div>
+            <h3>Todo el material en un solo proveedor</h3>
+            <p>
+              Envases, consumibles, menaje, higiene y protección seleccionados para cocinas que sirven miles de raciones al día.
+            </p>
+            <ul class="clean">
+              <li>Envases y bandejas para línea fría, caliente y regeneración.</li>
+              <li>Tapas, films, bolsas y soluciones de transporte.</li>
+              <li>Utensilios y menaje adaptados a producción intensiva.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>●</span> Stock y entregas</div>
+            <h3>Material siempre disponible, sin sobrealmacenar</h3>
+            <p>
+              Trabajamos con previsiones de consumo y calendarios de servicio para que no falte material ni
+              te veas obligado a bloquear capital en exceso de stock.
+            </p>
+            <ul class="clean">
+              <li>Entregas programadas por centro o cocina central.</li>
+              <li>Propuestas de mínimos de stock por referencia.</li>
+              <li>Alertas de rotura de stock y propuestas alternativas.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>●</span> Optimización y control</div>
+            <h3>Reducir costes sin perder seguridad ni imagen</h3>
+            <p>
+              Revisamos tu catálogo de materiales para detectar mejoras: menos mermas, menos referencias,
+              mismo nivel de calidad y presentación para el comensal.
+            </p>
+            <ul class="clean">
+              <li>Análisis de consumo y coste por familia de producto.</li>
+              <li>Racionalización de referencias y formatos.</li>
+              <li>Alternativas más eficientes y sostenibles.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTORES -->
+    <section id="sectores">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Sectores</div>
+          <h2>Suministro adaptado a cada tipo de operación</h2>
+          <p>
+            Entendemos las particularidades de cada sector: horarios, normativas, dietas especiales,
+            picos de servicio y sensibilidad del usuario final.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="pill"><span>🏥</span> Colectividades</div>
+            <h3>Catering para colectividades</h3>
+            <p>
+              Hospitales, residencias, colegios y centros sociosanitarios con servicio diario y cero margen para el fallo.
+            </p>
+            <ul class="clean">
+              <li>Material para línea fría, caliente y mixta.</li>
+              <li>Raciones controladas y dietas especiales.</li>
+              <li>Entregas coordinadas por centro.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🏢</span> Corporativo y eventos</div>
+            <h3>Catering corporativo y eventos</h3>
+            <p>
+              Operadores que gestionan comedores de empresa, congresos y ferias, con picos de demanda y requisitos de imagen.
+            </p>
+            <ul class="clean">
+              <li>Soluciones para coffee breaks, cócteles y banquetes.</li>
+              <li>Referencias especiales para eventos y presentaciones.</li>
+              <li>Refuerzos de stock en campañas y fechas clave.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🍽️</span> Restauración organizada</div>
+            <h3>Restauración organizada y cocinas centrales</h3>
+            <p>
+              Cadenas y cocinas centrales que abastecen múltiples puntos de venta con estándares muy definidos.
+            </p>
+            <ul class="clean">
+              <li>Catálogo coordinado con central de compras.</li>
+              <li>Entregas a cocina central o puntos de venta.</li>
+              <li>Informes por centro para controlar consumos.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Productos</div>
+          <h2>Familias de producto pensadas para tu cocina</h2>
+          <p>
+            Un catálogo especializado en restauración colectiva y catering a gran escala, listo para adaptarse a tus
+            procesos y a las normativas vigentes.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="pill"><span>📦</span> Envases y embalajes</div>
+            <h3>Envases alimentarios</h3>
+            <p>
+              Soluciones para producción, transporte y servicio en línea fría, caliente y regeneración.
+            </p>
+            <ul class="clean">
+              <li>Bandejas y barquetas para horno y regeneración.</li>
+              <li>Envases para raciones individuales y menús completos.</li>
+              <li>Tapas, films, bolsas y sistemas de cierre seguro.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🍴</span> Menaje profesional</div>
+            <h3>Menaje y utensilios</h3>
+            <p>
+              Todo lo que necesitan cocina y servicio para trabajar a máximo rendimiento.
+            </p>
+            <ul class="clean">
+              <li>Cubiertos, platos y vasos para colectividades.</li>
+              <li>Utensilios para producción a gran volumen.</li>
+              <li>Bandejas de servicio, carros y accesorios.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🧼</span> Higiene</div>
+            <h3>Higiene y limpieza</h3>
+            <p>
+              Productos de limpieza y desinfección seleccionados para cocinas profesionales y comedores.
+            </p>
+            <ul class="clean">
+              <li>Detergentes, desengrasantes y desinfectantes.</li>
+              <li>Papel, celulosa y dispensadores.</li>
+              <li>Guantes, gorros, mascarillas y consumibles higiénicos.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🛡️</span> Seguridad</div>
+            <h3>Seguridad y protección</h3>
+            <p>
+              Equipos y consumibles que protegen a tu equipo y tus instalaciones.
+            </p>
+            <ul class="clean">
+              <li>EPIs básicos para cocina y servicio.</li>
+              <li>Elementos de señalización y seguridad.</li>
+              <li>Otros productos específicos según instalación.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes-somos">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Quiénes somos</div>
+          <h2>Ámbito Distribución, partner de materiales para catering profesional</h2>
+          <p>
+            Nacemos con un foco claro: acompañar a operadores de catering y restauración colectiva que necesitan un
+            proveedor de materiales que entienda su día a día y pueda crecer a su ritmo.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Nuestro propósito</h3>
+            <p>
+              Queremos que tus equipos puedan centrarse en cocinar y servir. Nosotros nos ocupamos de que el material
+              esté donde tiene que estar, cuando tiene que estar y al coste correcto.
+            </p>
+            <ul class="clean">
+              <li>Foco en catering y restauración colectiva.</li>
+              <li>Relaciones a largo plazo con nuestros clientes.</li>
+              <li>Visión de partner, no solo de proveedor.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Lo que nos diferencia</h3>
+            <p>
+              No servimos a todo el mundo. Trabajamos con empresas que operan cocinas centrales, colectividades y grandes volúmenes de servicio.
+            </p>
+            <ul class="clean">
+              <li>Especialización en operaciones de gran escala.</li>
+              <li>Acompañamiento cercano a equipos de compras y operaciones.</li>
+              <li>Adaptación a la evolución de tu negocio.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA / TIMELINE -->
+    <section id="historia">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Nuestra historia</div>
+          <h2>Cómo hemos llegado hasta aquí</h2>
+          <p>
+            La experiencia viene de escuchar a nuestros clientes, entender sus retos y adaptar nuestras soluciones
+            para que su operación funcione cada día mejor.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-year">Los inicios</div>
+            <h3>Escuchando a las cocinas que mueven miles de raciones</h3>
+            <p>
+              Empezamos trabajando con un grupo reducido de clientes de restauración colectiva, entendiendo sus necesidades
+              de material, sus picos de producción y los riesgos de rotura de stock.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">Crecimiento</div>
+            <h3>Crecer junto a operadores de catering</h3>
+            <p>
+              A medida que nuestros clientes ampliaban centros y volúmenes, ampliamos familias de producto y ajustamos nuestra
+              logística para acompañarles en su expansión.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">Especialización</div>
+            <h3>Un foco claro: catering a gran escala</h3>
+            <p>
+              Definimos claramente nuestro foco en empresas que gestionan cocinas centrales, colectividades y restauración organizada,
+              donde la fiabilidad del suministro es crítica.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">Futuro</div>
+            <h3>Seguir mejorando con datos, experiencia y cercanía</h3>
+            <p>
+              Continuamos desarrollando soluciones que combinan eficiencia, sostenibilidad y seguridad, en diálogo permanente con
+              los equipos que están cada día en la operación.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section id="como-trabajamos">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Cómo trabajamos</div>
+          <h2>Un proceso claro desde el primer contacto</h2>
+          <p>
+            Queremos que trabajar con Ámbito Distribución sea sencillo, predecible y transparente. Estos son los pasos que seguimos.
+          </p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-number">1</div>
+            <h3>Diagnóstico de tu operación</h3>
+            <p>
+              Analizamos tu modelo de cocina, número de servicios diarios, centros, familias clave y frecuencia actual de entrega.
+            </p>
+          </article>
+          <article class="step">
+            <div class="step-number">2</div>
+            <h3>Propuesta de suministro</h3>
+            <p>
+              Definimos familias de producto, referencias principales, mínimos de stock y calendario de entregas.
+            </p>
+          </article>
+          <article class="step">
+            <div class="step-number">3</div>
+            <h3>Implantación y seguimiento</h3>
+            <p>
+              Acompañamos los primeros meses, ajustando referencias, cantidades y frecuencias según tu realidad diaria.
+            </p>
+          </article>
+          <article class="step">
+            <div class="step-number">4</div>
+            <h3>Mejora continua</h3>
+            <p>
+              Revisamos periódicamente consumos, incidencias y nuevas necesidades para seguir optimizando juntos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALIDAD Y SOSTENIBILIDAD -->
+    <section id="calidad">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Calidad y sostenibilidad</div>
+          <h2>Materiales que cuidan de tu operación, de las personas y del entorno</h2>
+          <p>
+            El material que utilizas tiene impacto en la seguridad alimentaria, en la experiencia del comensal
+            y en la huella ambiental de tu actividad. Lo tenemos presente en cada decisión.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="pill"><span>✔️</span> Calidad</div>
+            <h3>Seguridad y cumplimiento normativo</h3>
+            <p>
+              Seleccionamos productos que cumplen la normativa alimentaria vigente y trabajamos con proveedores homologados.
+            </p>
+            <ul class="clean">
+              <li>Compatibilidad con normativa alimentaria.</li>
+              <li>Trazabilidad por lote y documentación disponible.</li>
+              <li>Acompañamiento en cambios regulatorios.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🌱</span> Sostenibilidad</div>
+            <h3>Alternativas más responsables</h3>
+            <p>
+              Buscamos opciones más sostenibles cuando es viable, equilibrando impacto ambiental, seguridad y operativa.
+            </p>
+            <ul class="clean">
+              <li>Opciones reciclables o de menor gramaje.</li>
+              <li>Asesoramiento en la transición de materiales.</li>
+              <li>Visión realista: sostenibilidad alineada con tu operación.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="pill"><span>🤝</span> Personas</div>
+            <h3>Relaciones a largo plazo</h3>
+            <p>
+              Creemos en relaciones estables basadas en confianza, transparencia y comunicación constante.
+            </p>
+            <ul class="clean">
+              <li>Interlocutores que conocen tu cuenta.</li>
+              <li>Comunicación clara ante incidencias.</li>
+              <li>Objetivo compartido: que el servicio no se detenga.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG / RECURSOS -->
+    <section id="blog">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Recursos</div>
+          <h2>Ideas y buenas prácticas para responsables de catering</h2>
+          <p>
+            Aquí podrás ir incorporando artículos y recursos pensados para equipos de operaciones, compras y calidad.
+          </p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-tag">Operaciones</div>
+            <h3>Cómo evitar roturas de stock sin llenar el almacén</h3>
+            <p>
+              Claves para definir mínimos por referencia y ajustar el calendario de entregas a tu curva real de consumo.
+            </p>
+          </article>
+          <article class="blog-card">
+            <div class="blog-tag">Costes</div>
+            <h3>3 palancas para reducir coste de materiales sin impactar al comensal</h3>
+            <p>
+              Racionalización de referencias, formatos y alternativas sostenibles con sentido operativo.
+            </p>
+          </article>
+          <article class="blog-card">
+            <div class="blog-tag">Normativa</div>
+            <h3>Qué tener en cuenta al cambiar de tipo de envase</h3>
+            <p>
+              Aspectos normativos, de seguridad y de percepción que conviene revisar antes de un cambio de material.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Contacto</div>
+          <h2>Hablemos de tu operación de catering</h2>
+          <p>
+            Cuéntanos brevemente tu modelo de cocina y número de servicios diarios. Prepararemos una propuesta de suministro
+            adaptada a tu realidad.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <form>
+              <div class="form-row">
+                <div>
+                  <label for="nombre">Nombre y apellidos</label>
+                  <input type="text" id="nombre" placeholder="Nombre completo" />
+                </div>
+                <div>
+                  <label for="empresa">Empresa</label>
+                  <input type="text" id="empresa" placeholder="Nombre de la empresa" />
+                </div>
+              </div>
+
+              <div class="form-row" style="margin-top:0.9rem;">
+                <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" placeholder="tu@empresa.com" />
+                </div>
+                <div>
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" placeholder="+34 ..." />
+                </div>
+              </div>
+
+              <div style="margin-top:0.9rem;">
+                <label for="tipo">Tipo de operación</label>
+                <select id="tipo">
+                  <option value="">Selecciona una opción</option>
+                  <option value="colectividades">Catering para colectividades</option>
+                  <option value="corporativo">Catering corporativo / eventos</option>
+                  <option value="restauracion">Restauración organizada / cocinas centrales</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <div style="margin-top:0.9rem;">
+                <label for="comidas">Comidas/día aproximadas</label>
+                <input type="text" id="comidas" placeholder="Ej. 2.500 raciones/día" />
+              </div>
+
+              <div style="margin-top:0.9rem;">
+                <label for="mensaje">Cuéntanos brevemente qué necesitas</label>
+                <textarea id="mensaje" placeholder="Explícanos tu situación actual, centros, retos y qué te gustaría mejorar."></textarea>
+              </div>
+
+              <div style="margin-top:1.2rem;">
+                <button type="submit" class="btn-primary">
+                  Enviar consulta
+                  <span>→</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="contact-box">
+            <h3>¿Qué nos ayuda a entender mejor tu caso?</h3>
+            <p>
+              Cuanta más información tengamos sobre tu operación, más ajustada podrá ser nuestra propuesta.
+            </p>
+            <ul>
+              <li>• Número aproximado de comidas/día y tipo de comensales.</li>
+              <li>• Si trabajáis con cocina central, centros independientes o modelo mixto.</li>
+              <li>• Familias de material que más impacto tienen en tu día a día.</li>
+            </ul>
+            <p style="margin-top:0.8rem;">
+              Mientras montamos el formulario definitivo, puedes escribirnos directamente a:
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:info@ambitodistribucion.com">info@ambitodistribucion.com</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Ámbito Distribución. Todos los derechos reservados.</div>
+      <div>
+        Sitio web para <a href="http://ambitodistribucion.com/" target="_blank" rel="noopener noreferrer">ambitodistribucion.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Año automático en el footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Toggle menú móvil
+    const navToggle = document.getElementById("navToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    navToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+    });
+
+    // Cerrar menú al hacer clic en un enlace (móvil)
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+      });
+    });
+  </script>
+</body>
+</html>
